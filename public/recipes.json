@@ -1,0 +1,1089 @@
+{
+  "rarities": [
+    {
+      "id": "very-common",
+      "name": "Very Common",
+      "slug": "very-common",
+      "icon": "⚪",
+      "description": "Basic recipes that are easy to make, perfect for beginners to practice",
+      "dropRate": "Very High",
+      "sellPrice": "Very Low",
+      "benefits": ["Quick crafting", "Low cost", "Stable income"]
+    },
+    {
+      "id": "common",
+      "name": "Common",
+      "slug": "common",
+      "icon": "🟢",
+      "description": "Basic recipes with simple preparation and low cost",
+      "dropRate": "High",
+      "sellPrice": "Low",
+      "benefits": ["Easy to make", "Low cost", "Suitable for mass production"]
+    },
+    {
+      "id": "uncommon",
+      "name": "Uncommon",
+      "slug": "uncommon",
+      "icon": "🔵",
+      "description": "Slightly challenging recipes requiring some cooking skills",
+      "dropRate": "Medium-High",
+      "sellPrice": "Medium",
+      "benefits": ["Medium profit", "Skill improvement", "Stable market demand"]
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "slug": "rare",
+      "icon": "🟣",
+      "description": "Precious recipes with lower success rate but rich rewards",
+      "dropRate": "Medium",
+      "sellPrice": "High",
+      "benefits": ["High profit", "Rare materials", "Reputation boost"]
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "slug": "legendary",
+      "icon": "🟠",
+      "description": "Legendary recipes requiring advanced skills and rare ingredients",
+      "dropRate": "Low",
+      "sellPrice": "Very High",
+      "benefits": ["Extremely high profit", "Unique effects", "Master-level reputation"]
+    },
+    {
+      "id": "mythical",
+      "name": "Mythical",
+      "slug": "mythical",
+      "icon": "🔴",
+      "description": "Mythical recipes that only top masters can master",
+      "dropRate": "Very Low",
+      "sellPrice": "Extremely High",
+      "benefits": ["Top-tier profit", "Mythical effects", "Legendary reputation"]
+    },
+    {
+      "id": "divine",
+      "name": "Divine",
+      "slug": "divine",
+      "icon": "🟡",
+      "description": "Divine recipes possessing extraordinary power",
+      "dropRate": "Extremely Low",
+      "sellPrice": "Extremely High",
+      "benefits": ["Divine profit", "Transcendent effects", "Supreme honor"]
+    },
+    {
+      "id": "prismatic",
+      "name": "Prismatic",
+      "slug": "prismatic",
+      "icon": "🌈",
+      "description": "Prismatic recipes shining with rainbow light",
+      "dropRate": "Extremely Rare",
+      "sellPrice": "Priceless",
+      "benefits": ["Rainbow profit", "Prismatic effects", "Ultimate glory"]
+    },
+    {
+      "id": "transcendent",
+      "name": "Transcendent",
+      "slug": "transcendent",
+      "icon": "✨",
+      "description": "The ultimate recipe that transcends everything, a legendary existence",
+      "dropRate": "Legendary",
+      "sellPrice": "Priceless treasure",
+      "benefits": ["Transcendent profit", "Ultimate effects", "Eternal legend"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "soup",
+      "name": "Soup",
+      "slug": "soup",
+      "icon": "🍜",
+      "description": "Warm and comforting soup recipes"
+    },
+    {
+      "id": "salad",
+      "name": "Salad",
+      "slug": "salad",
+      "icon": "🥗",
+      "description": "Fresh and healthy salad recipes"
+    },
+    {
+      "id": "cake",
+      "name": "Cake",
+      "slug": "cake",
+      "icon": "🍰",
+      "description": "Sweet and delicious cake recipes"
+    },
+    {
+      "id": "donut",
+      "name": "Donut",
+      "slug": "donut",
+      "icon": "🍩",
+      "description": "Glazed and filled donut recipes"
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwich",
+      "slug": "sandwich",
+      "icon": "🥪",
+      "description": "Hearty and filling sandwich recipes"
+    },
+    {
+      "id": "pie",
+      "name": "Pie",
+      "slug": "pie",
+      "icon": "🥧",
+      "description": "Sweet and savory pie recipes"
+    },
+    {
+      "id": "burger",
+      "name": "Burger",
+      "slug": "burger",
+      "icon": "🍔",
+      "description": "Juicy and flavorful burger recipes"
+    },
+    {
+      "id": "hot-dog",
+      "name": "Hot Dog",
+      "slug": "hot-dog",
+      "icon": "🌭",
+      "description": "Classic hot dog recipes"
+    },
+    {
+      "id": "waffle",
+      "name": "Waffle",
+      "slug": "waffle",
+      "icon": "🧇",
+      "description": "Crispy and fluffy waffle recipes"
+    },
+    {
+      "id": "ice-cream",
+      "name": "Ice Cream",
+      "slug": "ice-cream",
+      "icon": "🍦",
+      "description": "Cool and creamy ice cream recipes"
+    },
+    {
+      "id": "sushi",
+      "name": "Sushi",
+      "slug": "sushi",
+      "icon": "🍣",
+      "description": "Fresh and authentic sushi recipes"
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "slug": "pizza",
+      "icon": "🍕",
+      "description": "Cheesy and delicious pizza recipes"
+    },
+    {
+      "id": "smoothie",
+      "name": "Smoothie",
+      "slug": "smoothie",
+      "icon": "🥤",
+      "description": "Healthy and refreshing smoothie recipes"
+    },
+    {
+      "id": "sweet-tea",
+      "name": "Sweet Tea",
+      "slug": "sweet-tea",
+      "icon": "🍹",
+      "description": "Sweet and refreshing tea recipes"
+    },
+    {
+      "id": "porridge",
+      "name": "Porridge",
+      "slug": "porridge",
+      "icon": "🥣",
+      "description": "Warm and nutritious porridge recipes"
+    },
+    {
+      "id": "candy-apple",
+      "name": "Candy Apple",
+      "slug": "candy-apple",
+      "icon": "🍎",
+      "description": "Sweet candy apple treats"
+    },
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "slug": "spaghetti",
+      "icon": "🍝",
+      "description": "Classic spaghetti pasta recipes"
+    },
+    {
+      "id": "corndog",
+      "name": "Corndog",
+      "slug": "corndog",
+      "icon": "🌽",
+      "description": "Crispy corndog recipes"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "soup-001",
+      "categoryId": "soup",
+      "rarityId": "very-common",
+      "slug": "carrot-soup",
+      "name": "Carrot Soup",
+      "ingredients": ["1 Carrot"]
+    },
+    {
+      "id": "soup-002",
+      "categoryId": "soup",
+      "rarityId": "common",
+      "slug": "fruit-soup",
+      "name": "Fruit Soup",
+      "ingredients": ["1 Strawberry", "1 Peach", "1 Mango"]
+    },
+    {
+      "id": "soup-003",
+      "categoryId": "soup",
+      "rarityId": "uncommon",
+      "slug": "apple-grape-soup",
+      "name": "Apple Grape Soup",
+      "ingredients": ["1 Green Apple", "1 Grape"]
+    },
+    {
+      "id": "soup-004",
+      "categoryId": "soup",
+      "rarityId": "rare",
+      "slug": "coconut-strawberry-soup",
+      "name": "Coconut Strawberry Soup",
+      "ingredients": ["1 Coconut", "1 Elder Strawberry"]
+    },
+    {
+      "id": "salad-001",
+      "categoryId": "salad",
+      "rarityId": "common",
+      "slug": "bamboo-carrot-salad",
+      "name": "Bamboo Carrot Salad",
+      "ingredients": ["1 Bamboo", "3 Carrot"]
+    },
+    {
+      "id": "salad-002",
+      "categoryId": "salad",
+      "rarityId": "uncommon",
+      "slug": "garden-fresh-salad",
+      "name": "Garden Fresh Salad",
+      "ingredients": ["1 Orange Tulip", "1 Bamboo", "1 Carrot", "1 Tomato"]
+    },
+    {
+      "id": "salad-003",
+      "categoryId": "salad",
+      "rarityId": "rare",
+      "slug": "corn-tomato-salad",
+      "name": "Corn Tomato Salad",
+      "ingredients": ["1 Corn", "1 Tomato"]
+    },
+    {
+      "id": "salad-004",
+      "categoryId": "salad",
+      "rarityId": "legendary",
+      "slug": "blood-banana-salad",
+      "name": "Blood Banana Salad",
+      "ingredients": ["2 Blood Banana", "2 Tomato"]
+    },
+    {
+      "id": "salad-005",
+      "categoryId": "salad",
+      "rarityId": "mythical",
+      "slug": "spicy-pepper-salad",
+      "name": "Spicy Pepper Salad",
+      "ingredients": ["1 Tomato", "2 Pepper"]
+    },
+    {
+      "id": "salad-006",
+      "categoryId": "salad",
+      "rarityId": "divine",
+      "slug": "sugar-apple-salad",
+      "name": "Sugar Apple Salad",
+      "ingredients": ["4 Sugar Apple", "1 Tomato"]
+    },
+    {
+      "id": "salad-007",
+      "categoryId": "salad",
+      "rarityId": "prismatic",
+      "slug": "bone-blossom-salad",
+      "name": "Bone Blossom Salad",
+      "ingredients": ["4 Bone Blossom", "1 Tomato"]
+    },
+    {
+      "id": "salad-008",
+      "categoryId": "salad",
+      "rarityId": "transcendent",
+      "slug": "grand-tomato-salad",
+      "name": "Grand Tomato Salad",
+      "ingredients": ["1 Grand Tomato", "4 Bone Blossom"]
+    },
+    {
+      "id": "cake-001",
+      "categoryId": "cake",
+      "rarityId": "Uncommon",
+      "slug": "mixed-fruit-cake",
+      "name": "Mixed Fruit Cake",
+      "ingredients": ["1 Strawberry", "1 Tomato", "1 Corn", "1 Apple"]
+    },
+    {
+      "id": "cake-002",
+      "categoryId": "cake",
+      "rarityId": "rare",
+      "slug": "watermelon-corn-cake",
+      "name": "Watermelon Corn Cake",
+      "ingredients": ["2 Watermelon", "2 Corn"]
+    },
+    {
+      "id": "cake-003",
+      "categoryId": "cake",
+      "rarityId": "legendary",
+      "slug": "tropical-banana-cake",
+      "name": "Tropical Banana Cake",
+      "ingredients": ["2 Banana", "1 Blood Banana", "1 Moon Melon", "1 Soft Sunshine"]
+    },
+    {
+      "id": "cake-004",
+      "categoryId": "cake",
+      "rarityId": "mythical",
+      "slug": "coconut-banana-cake",
+      "name": "Coconut Banana Cake",
+      "ingredients": ["1 Bone Blossom", "1 Coconut", "3 Banana"]
+    },
+    {
+      "id": "cake-005",
+      "categoryId": "cake",
+      "rarityId": "divine",
+      "slug": "divine-strawberry-cake",
+      "name": "Divine Strawberry Cake",
+      "ingredients": ["1 Corn", "2 Elder Strawberry", "2 Sugar Apple"]
+    },
+    {
+      "id": "cake-006",
+      "categoryId": "cake",
+      "rarityId": "prismatic",
+      "slug": "prismatic-banana-cake",
+      "name": "Prismatic Banana Cake",
+      "ingredients": ["1 Banana", "3 Bone Blossom"]
+    },
+    {
+      "id": "cake-007",
+      "categoryId": "cake",
+      "rarityId": "transcendent",
+      "slug": "transcendent-beanstalk-cake",
+      "name": "Transcendent Beanstalk Cake",
+      "ingredients": ["3 Bone Blossom", "1 Beanstalk", "1 Banana"],
+      "note": "Only works when craving Cake"
+    },
+    {
+      "id": "donut-001",
+      "categoryId": "donut",
+      "rarityId": "Uncommon",
+      "slug": "classic-glazed-donut",
+      "name": "Classic Glazed Donut",
+      "ingredients": ["1 Tomato", "1 Corn", "1 Strawberry"]
+    },
+    {
+      "id": "donut-002",
+      "categoryId": "donut",
+      "rarityId": "Rare",
+      "slug": "tropical-fruit-donut",
+      "name": "Tropical Fruit Donut",
+      "ingredients": ["1 Corn", "1 Pineapple", "1 Blueberry"]
+    },
+    {
+      "id": "donut-003",
+      "categoryId": "donut",
+      "rarityId": "Legendary",
+      "slug": "serenity-sugar-donut",
+      "name": "Serenity Sugar Donut",
+      "ingredients": ["1 Corn", "1 Serenity", "1 Sugar Apple"]
+    },
+    {
+      "id": "donut-004",
+      "categoryId": "donut",
+      "rarityId": "Mythical",
+      "slug": "double-corn-donut",
+      "name": "Double Corn Donut",
+      "ingredients": ["2 Corn", "1 Sugar Apple"]
+    },
+    {
+      "id": "donut-005",
+      "categoryId": "donut",
+      "rarityId": "Divine",
+      "slug": "sugarglaze-apple-donut",
+      "name": "Sugarglaze Apple Donut",
+      "ingredients": ["1 Sugarglaze", "2 Sugar Apple"]
+    },
+    {
+      "id": "donut-006",
+      "categoryId": "donut",
+      "rarityId": "Prismatic",
+      "slug": "bone-blossom-donut",
+      "name": "Bone Blossom Donut",
+      "ingredients": ["4 Bone Blossom", "1 Sugarglaze"]
+    },
+    {
+      "id": "donut-007",
+      "categoryId": "donut",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-glaze-donut",
+      "name": "Transcendent Glaze Donut",
+      "ingredients": ["1 Sugarglaze", "4 Bone Blossom"]
+    },
+    {
+      "id": "sandwich-001",
+      "categoryId": "sandwich",
+      "rarityId": "Common",
+      "slug": "tomato-corn-sandwich",
+      "name": "Tomato Corn Sandwich",
+      "ingredients": ["2 Tomato", "1 Corn"]
+    },
+    {
+      "id": "sandwich-002",
+      "categoryId": "sandwich",
+      "rarityId": "Uncommon",
+      "slug": "garden-veggie-sandwich",
+      "name": "Garden Veggie Sandwich",
+      "ingredients": ["1 Tomato", "1 Carrot", "1 Corn"]
+    },
+    {
+      "id": "sandwich-003",
+      "categoryId": "sandwich",
+      "rarityId": "Rare",
+      "slug": "prickly-pear-sandwich",
+      "name": "Prickly Pear Sandwich",
+      "ingredients": ["1 Tomato", "1 Corn", "1 Pricky Pear"]
+    },
+    {
+      "id": "sandwich-004",
+      "categoryId": "sandwich",
+      "rarityId": "Legendary",
+      "slug": "pinecone-crunch-sandwich",
+      "name": "Pinecone Crunch Sandwich",
+      "ingredients": ["1 Tomato", "1 Giant Pinecone", "1 Corn"]
+    },
+    {
+      "id": "sandwich-005",
+      "categoryId": "sandwich",
+      "rarityId": "Mythical",
+      "slug": "gourmet-craving-sandwich",
+      "name": "Gourmet Craving Sandwich",
+      "ingredients": ["1 Tomato", "1 Corn", "1 Elder Strawberry", "1 Sugar Apple", "1 Ember Lily"],
+      "note": "Only works when craving a Sandwich"
+    },
+    {
+      "id": "sandwich-006",
+      "categoryId": "sandwich",
+      "rarityId": "Divine",
+      "slug": "divine-blossom-sandwich",
+      "name": "Divine Blossom Sandwich",
+      "ingredients": ["3 Bone Blossom", "1 Tomato", "1 Corn"],
+      "note": "Only works when craving a Sandwich"
+    },
+    {
+      "id": "sandwich-007",
+      "categoryId": "sandwich",
+      "rarityId": "Prismatic",
+      "slug": "violet-corn-sandwich",
+      "name": "Violet Corn Sandwich",
+      "ingredients": ["3 Bone Blossom", "1 Tomato", "1 Violet Corn"]
+    },
+    {
+      "id": "pie-001",
+      "categoryId": "pie",
+      "rarityId": "Rare",
+      "slug": "crown-melon-pie",
+      "name": "Crown Melon Pie",
+      "ingredients": ["1 Crown Melon", "1 Jalapeno"]
+    },
+    {
+      "id": "pie-002",
+      "categoryId": "pie",
+      "rarityId": "Legendary",
+      "slug": "pumpkin-apple-pie",
+      "name": "Pumpkin Apple Pie",
+      "ingredients": ["1 Pumpkin", "1 Apple"]
+    },
+    {
+      "id": "pie-003",
+      "categoryId": "pie",
+      "rarityId": "Mythical",
+      "slug": "sugar-apple-pumpkin-pie",
+      "name": "Sugar Apple Pumpkin Pie",
+      "ingredients": ["1 Sugar Apple", "1 Pumpkin"]
+    },
+    {
+      "id": "pie-004",
+      "categoryId": "pie",
+      "rarityId": "Divine",
+      "slug": "coconut-beanstalk-pie",
+      "name": "Coconut Beanstalk Pie",
+      "ingredients": ["1 Coconut", "1 Beanstalk"]
+    },
+    {
+      "id": "pie-005",
+      "categoryId": "pie",
+      "rarityId": "Prismatic",
+      "slug": "bone-blossom-pumpkin-pie",
+      "name": "Bone Blossom Pumpkin Pie",
+      "ingredients": ["4 Bone Blossom", "1 Pumpkin"]
+    },
+    {
+      "id": "pie-006",
+      "categoryId": "pie",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-choice-pie",
+      "name": "Transcendent Choice Pie",
+      "ingredients": ["1 Coconut or Pumpkin", "4 Bone Blossom"]
+    },
+    {
+      "id": "burger-001",
+      "categoryId": "burger",
+      "rarityId": "Rare",
+      "slug": "spicy-mint-burger",
+      "name": "Spicy Mint Burger",
+      "ingredients": ["1 Pepper", "1 Corn", "1 Tomato", "1 Mint"]
+    },
+    {
+      "id": "burger-002",
+      "categoryId": "burger",
+      "rarityId": "Legendary",
+      "slug": "classic-pepper-burger",
+      "name": "Classic Pepper Burger",
+      "ingredients": ["1 Pepper", "1 Corn", "1 Tomato"]
+    },
+    {
+      "id": "burger-003",
+      "categoryId": "burger",
+      "rarityId": "Mythical",
+      "slug": "bone-blossom-burger",
+      "name": "Bone Blossom Burger",
+      "ingredients": ["1 Pepper", "1 Corn", "1 Tomato", "1 Bone Blossom"]
+    },
+    {
+      "id": "burger-004",
+      "categoryId": "burger",
+      "rarityId": "Divine",
+      "slug": "divine-veggie-burger",
+      "name": "Divine Veggie Burger",
+      "ingredients": ["1 Corn", "1 Tomato", "3 Bone Blossom"]
+    },
+    {
+      "id": "burger-005",
+      "categoryId": "burger",
+      "rarityId": "Prismatic",
+      "slug": "grand-tomato-burger",
+      "name": "Grand Tomato Burger",
+      "ingredients": ["1 Grand Tomato", "1 Sugarglaze", "3 Bone Blossom"]
+    },
+    {
+      "id": "burger-006",
+      "categoryId": "burger",
+      "rarityId": "Transcendent",
+      "slug": "sunflow-glaze-burger",
+      "name": "Sunflow Glaze Burger",
+      "ingredients": ["1 Sugarglaze", "1 Sunflow", "3 Bone Blossom"]
+    },
+    {
+      "id": "hot-dog-001",
+      "categoryId": "hot-dog",
+      "rarityId": "Legendary",
+      "slug": "pepper-corn-hot-dog",
+      "name": "Pepper Corn Hot Dog",
+      "ingredients": ["1 Pepper", "1 Corn"]
+    },
+    {
+      "id": "hot-dog-002",
+      "categoryId": "hot-dog",
+      "rarityId": "Mythical",
+      "slug": "double-pepper-hot-dog",
+      "name": "Double Pepper Hot Dog",
+      "ingredients": ["2 Pepper", "1 Corn"]
+    },
+    {
+      "id": "hot-dog-003",
+      "categoryId": "hot-dog",
+      "rarityId": "Divine",
+      "slug": "ember-lily-hot-dog",
+      "name": "Ember Lily Hot Dog",
+      "ingredients": ["4 Ember Lily", "1 Corn"]
+    },
+    {
+      "id": "hot-dog-004",
+      "categoryId": "hot-dog",
+      "rarityId": "Prismatic",
+      "slug": "bone-blossom-hot-dog",
+      "name": "Bone Blossom Hot Dog",
+      "ingredients": ["4 Bone Blossom", "1 Corn"]
+    },
+    {
+      "id": "hot-dog-005",
+      "categoryId": "hot-dog",
+      "rarityId": "Transcendent",
+      "slug": "cauliflower-hot-dog",
+      "name": "Cauliflower Hot Dog",
+      "ingredients": ["4 Bone Blossom", "1 Cauliflower"]
+    },
+    {
+      "id": "waffle-001",
+      "categoryId": "waffle",
+      "rarityId": "Rare",
+      "slug": "strawberry-coconut-waffle",
+      "name": "Strawberry Coconut Waffle",
+      "ingredients": ["1 Strawberry", "1 Coconut"]
+    },
+    {
+      "id": "waffle-002",
+      "categoryId": "waffle",
+      "rarityId": "Legendary",
+      "slug": "peach-apple-waffle",
+      "name": "Peach Apple Waffle",
+      "ingredients": ["1 Peach", "1 Coconut", "1 Apple"]
+    },
+    {
+      "id": "waffle-003",
+      "categoryId": "waffle",
+      "rarityId": "Mythical",
+      "slug": "coconut-mango-waffle",
+      "name": "Coconut Mango Waffle",
+      "ingredients": ["2 Coconut", "2 Mango"]
+    },
+    {
+      "id": "waffle-004",
+      "categoryId": "waffle",
+      "rarityId": "Divine",
+      "slug": "sugar-apple-coconut-waffle",
+      "name": "Sugar Apple Coconut Waffle",
+      "ingredients": ["1 Sugar Apple", "1 Coconut"]
+    },
+    {
+      "id": "waffle-005",
+      "categoryId": "waffle",
+      "rarityId": "Prismatic",
+      "slug": "sugarglaze-blossom-waffle",
+      "name": "Sugarglaze Blossom Waffle",
+      "ingredients": ["2 Bone Blossom", "1 Sugarglaze"]
+    },
+    {
+      "id": "waffle-006",
+      "categoryId": "waffle",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-craving-waffle",
+      "name": "Transcendent Craving Waffle",
+      "ingredients": ["1 Sugar Apple", "1 Coconut", "3 Bone Blossom"],
+      "note": "Only works when craving a Waffle"
+    },
+    {
+      "id": "ice-cream-001",
+      "categoryId": "ice-cream",
+      "rarityId": "Uncommon",
+      "slug": "blueberry-corn-ice-cream",
+      "name": "Blueberry Corn Ice Cream",
+      "ingredients": ["1 Blueberry", "1 Corn"]
+    },
+    {
+      "id": "ice-cream-002",
+      "categoryId": "ice-cream",
+      "rarityId": "Rare",
+      "slug": "watermelon-corn-ice-cream",
+      "name": "Watermelon Corn Ice Cream",
+      "ingredients": ["1 Watermelon", "1 Corn"]
+    },
+    {
+      "id": "ice-cream-003",
+      "categoryId": "ice-cream",
+      "rarityId": "Legendary",
+      "slug": "banana-watermelon-ice-cream",
+      "name": "Banana Watermelon Ice Cream",
+      "ingredients": ["1 Banana", "1 Watermelon"]
+    },
+    {
+      "id": "ice-cream-004",
+      "categoryId": "ice-cream",
+      "rarityId": "Mythical",
+      "slug": "banana-sugar-apple-ice-cream",
+      "name": "Banana Sugar Apple Ice Cream",
+      "ingredients": ["1 Banana", "1 Sugar Apple"]
+    },
+    {
+      "id": "ice-cream-005",
+      "categoryId": "ice-cream",
+      "rarityId": "Divine",
+      "slug": "sugar-apple-glaze-ice-cream",
+      "name": "Sugar Apple Glaze Ice Cream",
+      "ingredients": ["1 Sugar Apple", "1 Sugarglaze"]
+    },
+    {
+      "id": "ice-cream-006",
+      "categoryId": "ice-cream",
+      "rarityId": "Prismatic",
+      "slug": "prismatic-craving-ice-cream",
+      "name": "Prismatic Craving Ice Cream",
+      "ingredients": ["1 Banana", "1 Sugar Apple", "3 Bone Blossom"],
+      "note": "Only works when craving Ice Cream"
+    },
+    {
+      "id": "ice-cream-007",
+      "categoryId": "ice-cream",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-craving-ice-cream",
+      "name": "Transcendent Craving Ice Cream",
+      "ingredients": ["1 Sugar Apple", "1 Sugarglaze", "3 Bone Blossom"],
+      "note": "Only works when craving Ice Cream"
+    },
+    {
+      "id": "sushi-001",
+      "categoryId": "sushi",
+      "rarityId": "Common",
+      "slug": "bamboo-corn-sushi",
+      "name": "Bamboo Corn Sushi",
+      "ingredients": ["4 Bamboo", "1 Corn"]
+    },
+    {
+      "id": "sushi-002",
+      "categoryId": "sushi",
+      "rarityId": "Rare",
+      "slug": "spike-mango-sushi",
+      "name": "Spike Mango Sushi",
+      "ingredients": ["1 Bamboo", "2 Corn", "1 Spike Mango"]
+    },
+    {
+      "id": "sushi-003",
+      "categoryId": "sushi",
+      "rarityId": "Legendary",
+      "slug": "cactus-bamboo-sushi",
+      "name": "Cactus Bamboo Sushi",
+      "ingredients": ["1 Bamboo", "1 Corn", "1 Cactus"]
+    },
+    {
+      "id": "sushi-004",
+      "categoryId": "sushi",
+      "rarityId": "Mythical",
+      "slug": "bone-blossom-bamboo-sushi",
+      "name": "Bone Blossom Bamboo Sushi",
+      "ingredients": ["2 Bamboo", "1 Corn", "2 Bone Blossom"]
+    },
+    {
+      "id": "sushi-005",
+      "categoryId": "sushi",
+      "rarityId": "Divine",
+      "slug": "divine-bamboo-sushi",
+      "name": "Divine Bamboo Sushi",
+      "ingredients": ["1 Bamboo", "1 Corn", "3 Bone Blossom"]
+    },
+    {
+      "id": "sushi-006",
+      "categoryId": "sushi",
+      "rarityId": "Prismatic",
+      "slug": "violet-corn-sunflower-sushi",
+      "name": "Violet Corn Sunflower Sushi",
+      "ingredients": ["1 Violet Corn", "1 Bamboo", "1 Sunflower", "2 Bone Blossom"]
+    },
+    {
+      "id": "pizza-001",
+      "categoryId": "pizza",
+      "rarityId": "Rare",
+      "slug": "strawberry-pepper-pizza",
+      "name": "Strawberry Pepper Pizza",
+      "ingredients": ["1 Strawberry", "1 Pepper", "1 Tomato", "1 Corn"]
+    },
+    {
+      "id": "pizza-002",
+      "categoryId": "pizza",
+      "rarityId": "Legendary",
+      "slug": "sugar-apple-veggie-pizza",
+      "name": "Sugar Apple Veggie Pizza",
+      "ingredients": ["1 Corn", "1 Tomato", "1 Pepper", "1 Sugar Apple"]
+    },
+    {
+      "id": "pizza-003",
+      "categoryId": "pizza",
+      "rarityId": "Mythical",
+      "slug": "mythical-sugar-apple-pizza",
+      "name": "Mythical Sugar Apple Pizza",
+      "ingredients": ["1 Pepper", "1 Tomato", "1 Sugar Apple", "1 Corn"]
+    },
+    {
+      "id": "pizza-004",
+      "categoryId": "pizza",
+      "rarityId": "Divine",
+      "slug": "divine-sugar-apple-pizza",
+      "name": "Divine Sugar Apple Pizza",
+      "ingredients": ["1 Sugar Apple", "1 Corn", "3 Bone Blossom"]
+    },
+    {
+      "id": "pizza-005",
+      "categoryId": "pizza",
+      "rarityId": "Prismatic",
+      "slug": "violet-corn-pizza",
+      "name": "Violet Corn Pizza",
+      "ingredients": ["1 Violet Corn", "1 Sugar Apple", "3 Bone Blossom"]
+    },
+    {
+      "id": "pizza-006",
+      "categoryId": "pizza",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-sugar-apple-pizza",
+      "name": "Transcendent Sugar Apple Pizza",
+      "ingredients": ["1 Sugar Apple", "1 Corn", "3 Bone Blossom"]
+    },
+    {
+      "id": "smoothie-001",
+      "categoryId": "smoothie",
+      "rarityId": "Uncommon",
+      "slug": "carrot-apple-smoothie",
+      "name": "Carrot Apple Smoothie",
+      "ingredients": ["1 Carrot", "1 Apple"]
+    },
+    {
+      "id": "smoothie-002",
+      "categoryId": "smoothie",
+      "rarityId": "Legendary",
+      "slug": "tomato-green-apple-smoothie",
+      "name": "Tomato Green Apple Smoothie",
+      "ingredients": ["4 Tomato", "1 Green Apple"]
+    },
+    {
+      "id": "smoothie-003",
+      "categoryId": "smoothie",
+      "rarityId": "Mythical",
+      "slug": "dragon-fruit-grape-smoothie",
+      "name": "Dragon Fruit Grape Smoothie",
+      "ingredients": ["1 Dragon Fruit", "1 Grape"]
+    },
+    {
+      "id": "smoothie-004",
+      "categoryId": "smoothie",
+      "rarityId": "Divine",
+      "slug": "mango-volcania-smoothie",
+      "name": "Mango Volcania Smoothie",
+      "ingredients": ["1 Mango", "1 Grand Volcania"]
+    },
+    {
+      "id": "smoothie-005",
+      "categoryId": "smoothie",
+      "rarityId": "Prismatic",
+      "slug": "sugar-apple-blossom-smoothie",
+      "name": "Sugar Apple Blossom Smoothie",
+      "ingredients": ["1 Sugar Apple", "1 Bone Blossom"]
+    },
+    {
+      "id": "smoothie-006",
+      "categoryId": "smoothie",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-sugar-apple-smoothie",
+      "name": "Transcendent Sugar Apple Smoothie",
+      "ingredients": ["1 Sugar Apple", "4 Bone Blossom"]
+    },
+    {
+      "id": "sweet-tea-001",
+      "categoryId": "sweet-tea",
+      "rarityId": "Rare",
+      "slug": "blueberry-serenity-tea",
+      "name": "Blueberry Serenity Tea",
+      "ingredients": ["2 Blueberry", "2 Serenity"],
+      "note": "Only works when craving Sweet Tea"
+    },
+    {
+      "id": "sweet-tea-002",
+      "categoryId": "sweet-tea",
+      "rarityId": "Legendary",
+      "slug": "mint-pineapple-tea",
+      "name": "Mint Pineapple Tea",
+      "ingredients": ["1 Mint", "1 Pineapple"],
+      "note": "Only works when craving Sweet Tea"
+    },
+    {
+      "id": "sweet-tea-003",
+      "categoryId": "sweet-tea",
+      "rarityId": "Mythical",
+      "slug": "ember-lily-burning-bud-tea",
+      "name": "Ember Lily Burning Bud Tea",
+      "ingredients": ["2 Ember Lily", "1 Burning Bud", "1 Blueberry"]
+    },
+    {
+      "id": "sweet-tea-004",
+      "categoryId": "sweet-tea",
+      "rarityId": "Divine",
+      "slug": "ember-lily-mango-tea",
+      "name": "Ember Lily Mango Tea",
+      "ingredients": ["1 Ember Lily", "1 Mango"]
+    },
+    {
+      "id": "sweet-tea-005",
+      "categoryId": "sweet-tea",
+      "rarityId": "Prismatic",
+      "slug": "sugar-apple-ember-tea",
+      "name": "Sugar Apple Ember Tea",
+      "ingredients": ["4 Sugar Apple", "1 Ember Lily"]
+    },
+    {
+      "id": "sweet-tea-006",
+      "categoryId": "sweet-tea",
+      "rarityId": "Transcendent",
+      "slug": "candy-blossom-tea",
+      "name": "Candy Blossom Tea",
+      "ingredients": ["2 Candy Blossom", "3 Bone Blossom"]
+    },
+    {
+      "id": "porridge-001",
+      "categoryId": "porridge",
+      "rarityId": "Rare",
+      "slug": "cauliflower-corn-porridge",
+      "name": "Cauliflower Corn Porridge",
+      "ingredients": ["1 Cauliflower", "1 Corn", "1 Lingonberry"]
+    },
+    {
+      "id": "porridge-002",
+      "categoryId": "porridge",
+      "rarityId": "Legendary",
+      "slug": "banana-apple-porridge",
+      "name": "Banana Apple Porridge",
+      "ingredients": ["2 Banana", "1 Apple"],
+      "note": "Only works when craving Porridge"
+    },
+    {
+      "id": "porridge-003",
+      "categoryId": "porridge",
+      "rarityId": "Mythical",
+      "slug": "violet-corn-dragon-fruit-porridge",
+      "name": "Violet Corn Dragon Fruit Porridge",
+      "ingredients": ["2 Violet Corn", "3 Dragon Fruit"]
+    },
+    {
+      "id": "porridge-004",
+      "categoryId": "porridge",
+      "rarityId": "Divine",
+      "slug": "violet-corn-mango-porridge",
+      "name": "Violet Corn Mango Porridge",
+      "ingredients": ["2 Violet Corn", "3 Mango"]
+    },
+    {
+      "id": "porridge-005",
+      "categoryId": "porridge",
+      "rarityId": "Prismatic",
+      "slug": "violet-corn-banana-porridge",
+      "name": "Violet Corn Banana Porridge",
+      "ingredients": ["1 Violet Corn", "1 Banana", "3 Bone Blossom"]
+    },
+    {
+      "id": "porridge-006",
+      "categoryId": "porridge",
+      "rarityId": "Transcendent",
+      "slug": "banana-sugar-apple-porridge",
+      "name": "Banana Sugar Apple Porridge",
+      "ingredients": ["1 Banana", "1 Sugar Apple", "3 Bone Blossom"]
+    },
+    {
+      "id": "candy-apple-001",
+      "categoryId": "candy-apple",
+      "rarityId": "Mythical",
+      "slug": "sugar-apple-blueberry-candy",
+      "name": "Sugar Apple Blueberry Candy",
+      "ingredients": ["1 Sugar Apple", "1 Blueberry"]
+    },
+    {
+      "id": "candy-apple-002",
+      "categoryId": "candy-apple",
+      "rarityId": "Divine",
+      "slug": "sugar-apple-mango-candy",
+      "name": "Sugar Apple Mango Candy",
+      "ingredients": ["1 Sugar Apple", "1 Mango"]
+    },
+    {
+      "id": "candy-apple-003",
+      "categoryId": "candy-apple",
+      "rarityId": "Prismatic",
+      "slug": "sugar-apple-strawberry-candy",
+      "name": "Sugar Apple Strawberry Candy",
+      "ingredients": ["1 Sugar Apple", "1 Elder Strawberry"]
+    },
+    {
+      "id": "candy-apple-004",
+      "categoryId": "candy-apple",
+      "rarityId": "Transcendent",
+      "slug": "sugar-apple-blossom-candy",
+      "name": "Sugar Apple Blossom Candy",
+      "ingredients": ["1 Sugar Apple", "1 Bone Blossom"]
+    },
+    {
+      "id": "spaghetti-001",
+      "categoryId": "spaghetti",
+      "rarityId": "Legendary",
+      "slug": "ball-pepper-spaghetti",
+      "name": "Ball Pepper Spaghetti",
+      "ingredients": ["1 Corn", "1 Ball Pepper", "1 Cauliflower", "1 Tomato"]
+    },
+    {
+      "id": "spaghetti-002",
+      "categoryId": "spaghetti",
+      "rarityId": "Mythical",
+      "slug": "mushroom-dragon-pepper-spaghetti",
+      "name": "Mushroom Dragon Pepper Spaghetti",
+      "ingredients": ["1 Tomato", "1 Corn", "1 Mushroom", "2 Dragon Pepper"]
+    },
+    {
+      "id": "spaghetti-003",
+      "categoryId": "spaghetti",
+      "rarityId": "Divine",
+      "slug": "beanstalk-ember-lily-spaghetti",
+      "name": "Beanstalk Ember Lily Spaghetti",
+      "ingredients": ["1 Tomato", "1 Corn", "1 Beanstalk", "2 Ember Lily"]
+    },
+    {
+      "id": "spaghetti-004",
+      "categoryId": "spaghetti",
+      "rarityId": "Prismatic",
+      "slug": "bell-pepper-bone-blossom-spaghetti",
+      "name": "Bell Pepper Bone Blossom Spaghetti",
+      "ingredients": ["1 Tomato", "1 Corn", "1 Bell Pepper", "2 Bone Blossom"]
+    },
+    {
+      "id": "spaghetti-005",
+      "categoryId": "spaghetti",
+      "rarityId": "Transcendent",
+      "slug": "transcendent-choice-spaghetti",
+      "name": "Transcendent Choice Spaghetti",
+      "ingredients": ["1 Corn OR Sugarglaze", "1 Tomato", "3 Bone Blossom"]
+    },
+    {
+      "id": "corndog-001",
+      "categoryId": "corndog",
+      "rarityId": "Legendary",
+      "slug": "gleamroot-pepper-corndog",
+      "name": "Gleamroot Pepper Corndog",
+      "ingredients": ["1 Gleamroot", "1 Pepper", "1 Corn"]
+    },
+    {
+      "id": "corndog-002",
+      "categoryId": "corndog",
+      "rarityId": "Mythical",
+      "slug": "giant-pinecone-corndog",
+      "name": "Giant Pinecone Corndog",
+      "ingredients": ["1 Giant Pinecone", "1 Pepper", "1 Corn"]
+    },
+    {
+      "id": "corndog-003",
+      "categoryId": "corndog",
+      "rarityId": "Divine",
+      "slug": "double-pepper-pinecone-corndog",
+      "name": "Double Pepper Pinecone Corndog",
+      "ingredients": ["1 Giant Pinecone", "2 Pepper", "2 Corn"]
+    },
+    {
+      "id": "corndog-004",
+      "categoryId": "corndog",
+      "rarityId": "Prismatic",
+      "slug": "bone-blossom-pinecone-corndog",
+      "name": "Bone Blossom Pinecone Corndog",
+      "ingredients": ["1 Giant Pinecone", "1 Pepper", "1 Corn", "2 Bone Blossom"]
+    },
+    {
+      "id": "corndog-005",
+      "categoryId": "corndog",
+      "rarityId": "Transcendent",
+      "slug": "violet-corn-pinecone-corndog",
+      "name": "Violet Corn Pinecone Corndog",
+      "ingredients": ["1 Violet Corn", "1 Giant Pinecone", "3 Bone Blossom"]
+    }
+  ]
+}

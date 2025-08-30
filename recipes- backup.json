@@ -1,0 +1,918 @@
+{
+  "recipes": [
+    {
+      "category": "Soup",
+      "recipes_list": [
+        {
+          "rarity": "Very Common",
+          "ingredients": [
+            "1 Carrot"
+          ]
+        },
+        {
+          "rarity": "Common",
+          "ingredients": [
+            "1 Strawberry",
+            "1 Peach",
+            "1 Mango"
+          ]
+        },
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Green Apple",
+            "1 Grape"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Coconut",
+            "1 Elder Strawberry"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Salad",
+      "recipes_list": [
+        {
+          "rarity": "Common",
+          "ingredients": [
+            "1 Bamboo",
+            "3 Carrot"
+          ]
+        },
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Orange Tulip",
+            "1 Bamboo",
+            "1 Carrot",
+            "1 Tomato"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Corn",
+            "1 Tomato"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "2 Blood Banana",
+            "2 Tomato"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Tomato",
+            "2 Pepper"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "4 Sugar Apple",
+            "1 Tomato"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "4 Bone Blossom",
+            "1 Tomato"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Grand Tomato",
+            "4 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Cake",
+      "recipes_list": [
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Strawberry",
+            "1 Tomato",
+            "1 Corn",
+            "1 Apple"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "2 Watermelon",
+            "2 Corn"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "2 Banana",
+            "1 Blood Banana",
+            "1 Moon Melon",
+            "1 Soft Sunshine"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Bone Blossom",
+            "1 Coconut",
+            "3 Banana"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Corn",
+            "2 Elder Strawberry",
+            "2 Sugar Apple"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Banana",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "3 Bone Blossom",
+            "1 Beanstalk",
+            "1 Banana"
+          ],
+          "note": "Only works when craving Cake"
+        }
+      ]
+    },
+    {
+      "category": "Donut",
+      "recipes_list": [
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Tomato",
+            "1 Corn",
+            "1 Strawberry"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Corn",
+            "1 Pineapple",
+            "1 Blueberry"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Corn",
+            "1 Serenity",
+            "1 Sugar Apple"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "2 Corn",
+            "1 Sugar Apple"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Sugarglaze",
+            "2 Sugar Apple"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "4 Bone Blossom",
+            "1 Sugarglaze"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugarglaze",
+            "4 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Sandwich",
+      "recipes_list": [
+        {
+          "rarity": "Common",
+          "ingredients": [
+            "2 Tomato",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Tomato",
+            "1 Carrot",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Tomato",
+            "1 Corn",
+            "1 Pricky Pear"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Tomato",
+            "1 Giant Pinecone",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Tomato",
+            "1 Corn",
+            "1 Elder Strawberry",
+            "1 Sugar Apple",
+            "1 Ember Lily"
+          ],
+          "note": "Only works when craving a Sandwich"
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "3 Bone Blossom",
+            "1 Tomato",
+            "1 Corn"
+          ],
+          "note": "Only works when craving a Sandwich"
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "3 Bone Blossom",
+            "1 Tomato",
+            "1 Violet Corn"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Pie",
+      "recipes_list": [
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Crown Melon",
+            "1 Jalapeno"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Pumpkin",
+            "1 Apple"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Pumpkin"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Coconut",
+            "1 Beanstalk"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "4 Bone Blossom",
+            "1 Pumpkin"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Coconut or Pumpkin",
+            "4 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Burger",
+      "recipes_list": [
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Pepper",
+            "1 Corn",
+            "1 Tomato",
+            "1 Mint"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Pepper",
+            "1 Corn",
+            "1 Tomato"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Pepper",
+            "1 Corn",
+            "1 Tomato",
+            "1 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Corn",
+            "1 Tomato",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Grand Tomato",
+            "1 Sugarglaze",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugarglaze",
+            "1 Sunflow",
+            "3 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Hot Dog",
+      "recipes_list": [
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Pepper",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "2 Pepper",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "4 Ember Lily",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "4 Bone Blossom",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "4 Bone Blossom",
+            "1 Cauliflower"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Waffle",
+      "recipes_list": [
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Strawberry",
+            "1 Coconut"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Peach",
+            "1 Coconut",
+            "1 Apple"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "2 Coconut",
+            "2 Mango"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Coconut"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "2 Bone Blossom",
+            "1 Sugarglaze"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Coconut",
+            "3 Bone Blossom"
+          ],
+          "note": "Only works when craving a Waffle"
+        }
+      ]
+    },
+    {
+      "category": "Ice Cream",
+      "recipes_list": [
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Blueberry",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Watermelon",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Banana",
+            "1 Watermelon"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Banana",
+            "1 Sugar Apple"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Sugarglaze"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Banana",
+            "1 Sugar Apple",
+            "3 Bone Blossom"
+          ],
+          "note": "Only works when craving Ice Cream"
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Sugarglaze",
+            "3 Bone Blossom"
+          ],
+          "note": "Only works when craving Ice Cream"
+        }
+      ]
+    },
+    {
+      "category": "Sushi",
+      "recipes_list": [
+        {
+          "rarity": "Common",
+          "ingredients": [
+            "4 Bamboo",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Bamboo",
+            "2 Corn",
+            "1 Spike Mango"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Bamboo",
+            "1 Corn",
+            "1 Cactus"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "2 Bamboo",
+            "1 Corn",
+            "2 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Bamboo",
+            "1 Corn",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Violet Corn",
+            "1 Bamboo",
+            "1 Sunflower",
+            "2 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Pizza",
+      "recipes_list": [
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Strawberry",
+            "1 Pepper",
+            "1 Tomato",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Corn",
+            "1 Tomato",
+            "1 Pepper",
+            "1 Sugar Apple"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Pepper",
+            "1 Tomato",
+            "1 Sugar Apple",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Corn",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Violet Corn",
+            "1 Sugar Apple",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Corn",
+            "3 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Smoothie",
+      "recipes_list": [
+        {
+          "rarity": "Uncommon",
+          "ingredients": [
+            "1 Carrot",
+            "1 Apple"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "4 Tomato",
+            "1 Green Apple"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Dragon Fruit",
+            "1 Grape"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Mango",
+            "1 Grand Volcania"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugar Apple",
+            "4 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Sweet Tea",
+      "recipes_list": [
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "2 Blueberry",
+            "2 Serenity"
+          ],
+          "note": "Only works when craving Sweet Tea"
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Mint",
+            "1 Pineapple"
+          ],
+          "note": "Only works when craving Sweet Tea"
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "2 Ember Lily",
+            "1 Burning Bud",
+            "1 Blueberry"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Ember Lily",
+            "1 Mango"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "4 Sugar Apple",
+            "1 Ember Lily"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "2 Candy Blossom",
+            "3 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Porridge",
+      "recipes_list": [
+        {
+          "rarity": "Rare",
+          "ingredients": [
+            "1 Cauliflower",
+            "1 Corn",
+            "1 Lingonberry"
+          ]
+        },
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "2 Banana",
+            "1 Apple"
+          ],
+          "note": "Only works when craving Porridge"
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "2 Violet Corn",
+            "3 Dragon Fruit"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "2 Violet Corn",
+            "3 Mango"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Violet Corn",
+            "1 Banana",
+            "3 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Banana",
+            "1 Sugar Apple",
+            "3 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Candy Apple",
+      "recipes_list": [
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Blueberry"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Mango"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Elder Strawberry"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Sugar Apple",
+            "1 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Spaghetti",
+      "recipes_list": [
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Corn",
+            "1 Ball Pepper",
+            "1 Cauliflower",
+            "1 Tomato"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Tomato",
+            "1 Corn",
+            "1 Mushroom",
+            "2 Dragon Pepper"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Tomato",
+            "1 Corn",
+            "1 Beanstalk",
+            "2 Ember Lily"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Tomato",
+            "1 Corn",
+            "1 Bell Pepper",
+            "2 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Corn OR Sugarglaze",
+            "1 Tomato",
+            "3 Bone Blossom"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Corndog",
+      "recipes_list": [
+        {
+          "rarity": "Legendary",
+          "ingredients": [
+            "1 Gleamroot",
+            "1 Pepper",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Mythical",
+          "ingredients": [
+            "1 Giant Pinecone",
+            "1 Pepper",
+            "1 Corn"
+          ]
+        },
+        {
+          "rarity": "Divine",
+          "ingredients": [
+            "1 Giant Pinecone",
+            "2 Pepper",
+            "2 Corn"
+          ]
+        },
+        {
+          "rarity": "Prismatic",
+          "ingredients": [
+            "1 Giant Pinecone",
+            "1 Pepper",
+            "1 Corn",
+            "2 Bone Blossom"
+          ]
+        },
+        {
+          "rarity": "Transcendent",
+          "ingredients": [
+            "1 Violet Corn",
+            "1 Giant Pinecone",
+            "3 Bone Blossom"
+          ]
+        }
+      ]
+    }
+  ]
+}
